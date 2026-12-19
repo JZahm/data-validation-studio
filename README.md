@@ -1,6 +1,6 @@
 # Data Validation Studio
 
-[Launch the public demo](https://booliacc.github.io/data-validation-studio/) · [Case study](CASE-STUDY.md) · [Deployment checks](DEPLOYMENT.md) · [Acceptance matrix](QA-REPORT.md)
+[Launch the public demo](https://jzahm.github.io/data-validation-studio/) · [Case study](CASE-STUDY.md) · [Deployment checks](DEPLOYMENT.md) · [Acceptance matrix](QA-REPORT.md)
 
 **An independent portfolio project by Julia Zahm. Use fictional data only.** No employer or customer records belong here. The sample is synthetic and this project represents no vendor or employer.
 
@@ -57,7 +57,7 @@ Warnings require review. Errors prevent Ready and require confirmation for a dra
 Open Studio.html directly in Chrome after building, or use the development server. Tested with Node 26 and installed Google Chrome.
 
 ```sh
-git clone https://github.com/BooliaCC/data-validation-studio.git
+git clone https://github.com/JZahm/data-validation-studio.git
 cd data-validation-studio
 npm ci
 npx playwright install firefox webkit
@@ -88,5 +88,5 @@ Build with npm run build. Serve only dist/ over HTTPS, retaining the assets dire
 [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) hosts the public release. The [workflow](.github/workflows/pages.yml) tests and builds main before publishing dist/. For a fork, select GitHub Actions in Settings → Pages. Repeat the live check with the command below, substituting your own public URL if applicable.
 
 ```sh
-STUDIO_URL=https://booliacc.github.io/data-validation-studio/ npm run demo -- --grep "demo from import"
+STUDIO_URL=https://jzahm.github.io/data-validation-studio/ npm run demo -- --grep "demo from import"
 ```
