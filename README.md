@@ -1,6 +1,6 @@
 # Data Validation Studio
 
-[Launch the public demo](https://julia-zahm-data-validation-studio.balmyrook16384.chatgpt.site/) · [Case study](CASE-STUDY.md) · [Deployment checks](DEPLOYMENT.md) · [Acceptance matrix](QA-REPORT.md)
+[Launch the public demo](https://booliacc.github.io/data-validation-studio/) · [Case study](CASE-STUDY.md) · [Deployment checks](DEPLOYMENT.md) · [Acceptance matrix](QA-REPORT.md)
 
 **An independent portfolio project by Julia Zahm. Use fictional data only.** No employer or customer records belong here. The sample is synthetic and this project represents no vendor or employer.
 
@@ -77,9 +77,16 @@ The build regenerates dist/ and the self-contained Studio.html. The browser test
 - Report contains current findings with record number, source value and last validated value. A clean report has headers only. Download the initial report before editing for a separate baseline. Reset and reload discard all in-memory work. No persistence, analytics, remote fonts or upload endpoints. Protect downloaded copies separately.
 
 ## Verification and known limitations
-12 unit groups and 8 local browser runs passed. The live Sites URL passed the complete automated workflow in Chrome, Firefox and WebKit. Safari passed a manual sample-through-revalidation check. See [deployment evidence](DEPLOYMENT.md) for exact scope and the [original acceptance review](QA-REPORT.md) for regression cases.
+12 unit groups and 8 local browser runs passed. The live GitHub Pages URL passed the complete automated workflow in Chrome, Firefox and WebKit. Safari passed a manual sample-through-revalidation check. See [deployment evidence](DEPLOYMENT.md) for exact scope and the [original acceptance review](QA-REPORT.md) for regression cases.
 
 No screen-reader certification, deliverability check or destination-system guarantee. Work is in memory and reload discards it. Dense input can slow the main thread. Mixed line endings outside quotes, NUL characters and headers that collide after formula escaping are rejected.
 
 ## Static hosting
 Build with npm run build. Serve only dist/ over HTTPS, retaining the assets directory. The app supports subdirectories through relative asset paths. The standalone Studio.html works locally after building. See [deployment notes](DEPLOYMENT.md) for hosting and repeat verification.
+
+
+[GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) hosts the public release. The [workflow](.github/workflows/pages.yml) tests and builds main before publishing dist/. For a fork, select GitHub Actions in Settings → Pages. Repeat the live check with the command below, substituting your own public URL if applicable.
+
+```sh
+STUDIO_URL=https://booliacc.github.io/data-validation-studio/ npm run demo -- --grep "demo from import"
+```

@@ -1,4 +1,6 @@
-# Data Validation Studio | Release review
+# Data Validation Studio | Original MVP review
+
+This is a historical test snapshot. See [public deployment checks](DEPLOYMENT.md) for subsequent Firefox, Safari, WebKit and live hosting results.
 18 December 2026 · PRD v1.0 §10 · baseline 6165cc4 · macOS, Node 26.15, headless Google Chrome via Playwright
 
 **Go for an offline, fictional-data portfolio demonstration in Chrome.** All 13 acceptance criteria passed in the scope below. No observed blocking failures remain in that scope. Public deployment and live employee processing are outside this sign-off. This was an automated engineering review with synthetic inputs. Independent user acceptance is pending.
