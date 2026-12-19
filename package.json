@@ -1,0 +1,33 @@
+{
+  "name": "data-validation-studio",
+  "version": "1.0.0",
+  "description": "Local CSV validation for employee onboarding",
+  "scripts": {
+    "test": "node --import tsx --test tests.ts",
+    "dev": "vite",
+    "build": "tsc && vite build --base=./ && node portable.mjs",
+    "demo": "playwright test"
+  },
+  "keywords": [],
+  "author": "Julia Zahm",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lucide-react": "^1.94.0",
+    "papaparse": "^5.7.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "prettier": "^3.10.3"
+  }
+}

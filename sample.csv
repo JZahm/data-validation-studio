@@ -1,0 +1,13 @@
+employee_id,first_name,last_name,email,hire_date,department,employment_status,termination_date,notes
+0001,Mira,Vale,mira@example.com,2024-02-29,Design,Active,,"Remote, east"
+0002,Theo,Reed,theo@example.com,2025-01-10,Sales,Active,,
+0002,Ivy,Lane,ivy@example.com,2025-02-10,Design,Leave,,
+0004,,Lake,lake@example.com,2025-03-01,Operations,Active,,
+0005,Noor,West,noor@,2025-04-01,Finance,Active,,
+0006,Rio,Park,rio@example.com,2025-02-29,Sales,Active,,
+0007,Luz,North,luz@example.com,2025-03-01,Design,Inactive,2024-12-20,
+0008,Sam,Bay,sam@example.com,2025-04-01,Support,Inactive,,
+0009, Ari ,Pine,team@example.com,2025-05-01,Support,Active,,
+0010,Kit,Wood,team@example.com,2025-05-02,Support,Leave,,
+0011,Rae,Stone,rae@example.com,2025-06-01,Finance,Pending,,
+0012,Bo,Field,bo@example.com,2025-07-01,Sales,Inactive,2025-12-01,
